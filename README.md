@@ -73,7 +73,6 @@ I am interested in learning and working with:
 - ETL / ELT Pipelines
 - Data Warehousing
 - Data Modeling
-- Cloud Technologies
 
 My goal is to become a Data Engineer and build reliable and scalable data solutions.
 
